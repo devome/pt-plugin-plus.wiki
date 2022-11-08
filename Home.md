@@ -2,7 +2,7 @@
 
 ## 使用
 
-1. 克隆本仓库（需要安装git）
+1. 克隆本仓库（需要安装git，Linux用户自行安装，Windows请下载安装：https://gitforwindows.org/）
 ```shell
 cd ~  # 你可以指定为其他目录，如为其他目录，下面所有路径均作调整
 git clone https://github.com/devome/pt-plugin-plus.git
@@ -25,7 +25,7 @@ git pull
 
 ### Windows
 
-新建一个cmd脚本，内容如下，然后加入任务计划中即可。
+新建一个cmd脚本，内容如下，然后将该脚本加入任务计划中即可。任务计划如何添加请参考：https://blog.csdn.net/qq_41587516/article/details/112446587
 
 ```cmd
 cd ~\pt-plugin-plus
